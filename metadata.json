@@ -1,0 +1,6 @@
+{
+  "name": "Guia de Hábitos Saudáveis em Família",
+  "description": "Um guia prático, leve e sem julgamentos para ajudar pais e mães a cultivarem hábitos saudáveis com seus filhos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
